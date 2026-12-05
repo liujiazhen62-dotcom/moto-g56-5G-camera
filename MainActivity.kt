@@ -1,4 +1,4 @@
-package com.motorola.g56.camera
+app/src/main/java/com/motorola/g56/camera/package com.motorola.g56.camera
 
 import android.Manifest
 import android.annotation.SuppressLint
