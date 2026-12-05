@@ -1,4 +1,4 @@
-name: Build Moto G56 5G Camera APK
+.github/workflows/build_apk.ymlname: Build Moto G56 5G Camera APK
 
 on:
   push:
