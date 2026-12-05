@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="shortcut_night_short">超級夜拍</string>
+    <string name="shortcut_night_long">啟動 LYTIA 超級夜拍模式</string>
+    <string name="shortcut_cinema_short">電影級錄影</string>
+    <string name="shortcut_cinema_long">啟動 iPhone 風格電影級錄影</string>
+</resources>

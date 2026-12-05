@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut
+        android:shortcutId="quick_night_sight"
+        android:enabled="true"
+        android:icon="@android:drawable/ic_menu_camera"
+        android:shortcutShortLabel="@string/shortcut_night_short"
+        android:shortcutLongLabel="@string/shortcut_night_long">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:targetPackage="com.motorola.g56.camera"
+            android:targetClass="com.motorola.g56.camera.MainActivity">
+            <extra android:name="launch_mode" android:value="NIGHT_SIGHT" />
+        </intent>
+    </shortcut>
+    <shortcut
+        android:shortcutId="quick_cinematic"
+        android:enabled="true"
+        android:icon="@android:drawable/ic_menu_slideshow"
+        android:shortcutShortLabel="@string/shortcut_cinema_short"
+        android:shortcutLongLabel="@string/shortcut_cinema_long">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:targetPackage="com.motorola.g56.camera"
+            android:targetClass="com.motorola.g56.camera.MainActivity">
+            <extra android:name="launch_mode" android:value="CINEMATIC_VIDEO" />
+        </intent>
+    </shortcut>
+</shortcuts>
