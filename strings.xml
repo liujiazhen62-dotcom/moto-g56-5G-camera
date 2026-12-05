@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
+app/src/main/res/values/<?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="shortcut_night_short">超級夜拍</string>
     <string name="shortcut_night_long">啟動 LYTIA 超級夜拍模式</string>
